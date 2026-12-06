@@ -10,7 +10,7 @@ interface TechnologiesProps {
 const Technologies = ({ technologiesPromise }: TechnologiesProps) => {
   const technologies = use(technologiesPromise);
 
-  // Selected technologies
+  
   const [stack, setStack] = useState<Itechnologies[]>([]);
 
   const addToStack = (technology: Itechnologies) => {
@@ -28,7 +28,7 @@ const Technologies = ({ technologiesPromise }: TechnologiesProps) => {
 };
 
 
-  // Remove one technology
+  
   const removeFromStack = (id: string) => {
   const removedItem = stack.find((item) => item.id === id);
 
@@ -38,7 +38,7 @@ const Technologies = ({ technologiesPromise }: TechnologiesProps) => {
     toast.success(`${removedItem.name} removed successfully!`);
   }
 };
-  // Remove all technologies
+  
   const removeAll = () => {
   if (stack.length === 0) {
     toast.error("Your stack is already empty!");
@@ -74,7 +74,8 @@ const Technologies = ({ technologiesPromise }: TechnologiesProps) => {
           />
         </div>
 
-        {/* Your Stack */}
+        {/*
+        Stack */}
         <fieldset className="fieldset bg-base-200 border-base-300 rounded-box w-full lg:w-80 border p-4">
 
           <legend className="fieldset-legend font-bold text-xl">
