@@ -4,5 +4,6 @@ import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig({
+  base:'/assignment_5/',
   plugins: [react() , tailwindcss()],
 })
